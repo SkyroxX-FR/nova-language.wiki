@@ -7,5 +7,5 @@
 - [Syntaxe](Syntaxe)
 - [Modules et paquets](Modules-et-paquets)
 - [Types et compilation](Types-et-compilation)
-- [Calcul parallèle](Calcul-parallele)
-- [Dépannage](Depannage)
+- [Calcul parallèle](https://github.com/SkyroxX-FR/nova-language/wiki/Calcul-parall%C3%A8le)
+- [Dépannage](https://github.com/SkyroxX-FR/nova-language/wiki/D%C3%A9pannage)
